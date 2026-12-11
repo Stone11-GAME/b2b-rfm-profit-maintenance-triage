@@ -5,8 +5,8 @@ Evaluates customers orders with a RFM Score, Maintenance Index, and Categorizes 
 An end-to-end customer segmentation and account triage pipeline built in Python and Tableau Public. Rather than ranking B2B accounts solely on top-line revenue or order frequency, this project pairs **simulated gross profit** with a behavioral **Maintenance Load Index (0–100)** to isolate high-margin winners from high-friction accounts.
 
 ## Live Interactive Dashboards
-* **Main Dashboard (K-Means + Profit vs. Maintenance Matrix):** `https://public.tableau.com/views/rfm_profit_maintenance/B2BProfitMaintenanceDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link`
-* **Plan B Dashboard (Deterministic 1–5 RFM Score Grid):** 'https://public.tableau.com/views/rfm_Scores/RFMScores-PlanB?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link'
+* **Main Dashboard (K-Means + Profit vs. Maintenance Matrix):** https://public.tableau.com/views/rfm_profit_maintenance/B2BProfitMaintenanceDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+* **Plan B Dashboard (Deterministic 1–5 RFM Score Grid):** https://public.tableau.com/views/rfm_Scores/RFMScores-PlanB?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 ## Key Features
 * **Audited ETL Pipeline:** Combines multi-year transaction records, captures pre-filter cancellation counts (`Invoice` starting with `'C'`) as an operational friction signal, and logs row drops step-by-step.
 * **Profit & Effort Modeling:** Computes `Est_Gross_Profit` alongside a percentile-ranked `Maintenance_Load_Index` (`45%` order frequency + `30%` inverse AOV + `25%` cancellation rate).
